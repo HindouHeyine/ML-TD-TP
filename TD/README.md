@@ -49,5 +49,3 @@ Pour la classe Anomalie :
 
 210 anomalies détectées sur 230, avec 27 fausses alertes.
 
-## Auteur
-Hindou Heyine

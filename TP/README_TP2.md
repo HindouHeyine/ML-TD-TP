@@ -39,3 +39,14 @@ Le modèle Random Forest utilise une combinaison de 100 arbres de décision.
 Les performances des trois modèles sont évaluées à l'aide de l'accuracy, qui mesure la proportion de prédictions correctes sur les données de test.
 Chaque modèle effectue des prédictions sur le même ensemble de test, puis son score est calculé et affiché.
 Cette comparaison permet d'identifier le modèle ayant obtenu la meilleure accuracy dans cette expérimentation.
+
+# 6. Résultats obtenus et interprétation
+
+Le modèle KNN a obtenu la meilleure accuracy avec 97,37 %, suivi de Decision Tree et Random Forest qui présentent des performances identiques de 92,11 %.
+
+Ces résultats montrent que KNN est le modèle le plus performant sur ce jeu de test, avec une meilleure capacité à classer correctement les observations du dataset Iris.
+
+Les deux modèles basés sur les arbres obtiennent des résultats satisfaisants, mais légèrement inférieurs à ceux de KNN.
+
+Cette comparaison montre que les performances peuvent varier selon l'algorithme utilisé, même lorsque les modèles sont entraînés et évalués sur les mêmes données.
+

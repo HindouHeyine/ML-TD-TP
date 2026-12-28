@@ -1,7 +1,13 @@
-# Détection d'anomalies avec Isolation Forest
+# Modèle choisi : Isolation Forest
 
-TP du Master Systèmes d'Information (SI), Faculté des Sciences et Techniques,
-Université de Nouakchott, année 2026-2027.
+Pourquoi ce modèle :
+
+Il est conçu pour la détection d'anomalies. 
+Il apprend sans étiquettes (non supervisé). 
+Il est rapide et adapté aux grands volumes de données numériques.
+Il prend en compte plusieurs mesures à la fois.
+Il est disponible dans scikit-learn et simple à mettre en œuvre.
+
 
 ## Objectif
 Détecter les équipements défaillants à partir de leurs mesures, avec l'algorithme
@@ -12,6 +18,12 @@ Isolation Forest.
 - `equipment_anomaly_data.csv` : données
 - `Isolation_FOREST_finalef.pdf` : rapport
 - `Isolation_Forest_Presentation_derniere_version1.pptx` : présentation
+  
+# Source des données
+
+Nom :Ensemble de données de surveillance 🖲️des équipements 🖥️industriels
+Lien : https://www.kaggle.com/datasets/dnkumars/industrial-equipment-monitoring-dataset
+Fichier utilisé : equipment_anomaly_data.csv (6 687 237 octets), contenant de nombreuses lignes vides que le code supprime
 
 ## Données
 7 672 lignes utilisées, après suppression des lignes vides.

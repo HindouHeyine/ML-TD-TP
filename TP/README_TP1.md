@@ -26,8 +26,12 @@ Ce TP utilise principalement:
 
 Les données sont divisées en deux ensembles : 80 % pour l'entraînement et 20 % pour le test. Une standardisation est appliquée aux variables à l'aide de StandardScaler, puis un modèle de régression logistique est entraîné sur les données d'entraînement. Une fois entraîné, le modèle effectue des prédictions sur les données de test.
 
-# 5. Évaluation des résultats
+# 5.Résultats obtenus et interprétation
 
-Les performances du modèle sont évaluées à l'aide de l'accuracy, de la matrice de confusion et du rapport de classification. 
-L'accuracy obtenue est de 93 %, ce qui signifie que le modèle a correctement classé 28 observations sur les 30 utilisées pour le test. 
-La matrice de confusion et le rapport de classification permettent également d'examiner les résultats pour chaque classe et d'identifier les erreurs de prédiction.
+Le modèle de régression logistique a obtenu une accuracy de 93,33 % sur les données de test, ce qui signifie que 28 observations sur 30 ont été correctement classées.
+
+La matrice de confusion montre que les 10 observations de la classe 0 ont été correctement identifiées, tandis que deux erreurs ont été commises entre les classes 1 et 2.
+
+Le rapport de classification confirme ces résultats avec une précision, un rappel et un F1-score de 1,00 pour la classe 0, contre 0,90 pour les classes 1 et 2.
+
+Ces résultats montrent que le modèle présente de bonnes performances sur ce jeu de test, même s'il rencontre quelques difficultés à distinguer les classes 1 et 2.

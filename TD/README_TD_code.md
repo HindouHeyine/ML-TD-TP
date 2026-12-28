@@ -56,12 +56,12 @@ Le PR-AUC, calculé ici avec average_precision_score, permet d'évaluer les perf
 
 # 6. Résultats obtenus et interprétation
 
-Les résultats obtenus permettent d'analyser la capacité du modèle Isolation Forest à identifier les observations anormales.
+Le modèle Isolation Forest a été évalué sur 2 302 observations, dont 230 anomalies et 2 072 observations normales.
 
-La matrice de confusion permet de déterminer le nombre d'anomalies correctement détectées ainsi que les observations mal classées.
+La matrice de confusion montre que le modèle a correctement détecté 210 anomalies sur 230, tandis que 20 anomalies n'ont pas été identifiées. Il a également correctement reconnu 2 045 observations normales, avec 27 fausses alertes.
 
-La précision et le rappel de la classe Anomalie permettent d'évaluer respectivement la fiabilité des alertes produites et la capacité du modèle à retrouver les véritables anomalies.
+Le rapport de classification indique une précision de 89 %, un rappel de 91 % et un F1-score de 90 % pour la classe Anomalie. Ces résultats montrent que le modèle détecte une grande partie des anomalies, tout en produisant relativement peu de fausses alertes.
 
-Les scores ROC-AUC et PR-AUC permettent également d'apprécier la capacité du modèle à distinguer les observations normales des anomalies.
+Les scores ROC-AUC de 0,9854 et PR-AUC de 0,9545 montrent une bonne capacité à distinguer les observations normales des anomalies.
 
-L'interprétation finale doit tenir compte des valeurs obtenues, notamment du nombre d'anomalies non détectées et des fausses alertes.
+Globalement, Isolation Forest présente de bonnes performances sur ce jeu de données, même si certaines anomalies restent non détectées.

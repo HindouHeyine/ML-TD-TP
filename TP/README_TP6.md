@@ -47,11 +47,12 @@ Les modèles sont ensuite classés selon leur RMSE, du plus faible au plus élev
 
 # 6. Résultats obtenus et interprétation
 
-Les résultats obtenus permettent de comparer les performances des trois modèles sur les données de test.
+Les trois modèles de régression présentent des performances relativement proches sur les données de test. Le modèle Linear Regression obtient un RMSE de 53,853 et un R² de 0,453, tandis que Ridge atteint un RMSE de 53,777 et un R² de 0,454.
 
-Le modèle présentant le RMSE le plus faible est considéré comme le meilleur selon ce critère, car il produit globalement des erreurs de prédiction moins importantes.
+Le modèle Lasso obtient les meilleurs résultats avec une MAE de 42,805, un RMSE de 53,709 et un R² de 0,456. Il présente donc les erreurs de prédiction les plus faibles parmi les trois modèles, même si les différences restent limitées.
 
-La comparaison des valeurs réelles et prédites permet également d'observer la qualité des prédictions.
-Plus les points sont proches de la ligne diagonale, plus les prédictions correspondent aux valeurs réelles.
+Le coefficient R² de 0,456 indique que Lasso explique environ 45,6 % de la variation de la variable cible sur les données de test.
 
-L'analyse des métriques MAE, RMSE et R² permet ainsi d'identifier les différences de performance entre Linear Regression, Ridge et Lasso.
+Le graphique comparant les valeurs réelles et prédites montre que plusieurs observations s'éloignent de la ligne diagonale, ce qui révèle des erreurs de prédiction parfois importantes.
+
+Ces résultats montrent que Lasso est légèrement plus performant dans cette expérimentation, mais que les trois modèles présentent encore des limites pour prédire précisément la progression de la maladie.

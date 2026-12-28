@@ -41,3 +41,15 @@ Une validation croisée à cinq plis est utilisée pour sélectionner la meilleu
 Le modèle optimisé est ensuite évalué sur les données de test à l'aide de l'accuracy, du rapport de classification et de la matrice de confusion.
 
 Enfin, les performances du SVM initial et du SVM optimisé sont comparées à partir de l'accuracy et du F1-score afin d'analyser l'effet de l'optimisation.
+
+# 6. Résultats obtenus et interprétation
+
+Le modèle SVM initial a obtenu une accuracy de 97,90 % et un F1-score de 98,32 % sur les données de test, ce qui montre de très bonnes performances de classification.
+
+Après l'optimisation avec GridSearchCV, les meilleurs hyperparamètres sélectionnés sont C = 1, gamma = 0,01 et le noyau RBF. Le meilleur F1-score moyen obtenu en validation croisée est de 97,79 %.
+
+Le modèle optimisé a obtenu une accuracy de 97,20 % et un F1-score de 97,80 %. Ces résultats sont légèrement inférieurs à ceux du modèle initial.
+
+La matrice de confusion du modèle optimisé montre que 139 observations sur 143 ont été correctement classées, avec quatre erreurs de prédiction.
+
+Cette comparaison montre que l'optimisation des hyperparamètres ne garantit pas systématiquement une amélioration des performances sur les données de test. Dans cette expérimentation, le modèle SVM initial reste légèrement plus performant que le modèle optimisé.

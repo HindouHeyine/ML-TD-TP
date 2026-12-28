@@ -40,3 +40,15 @@ Une validation croisée stratifiée à cinq plis est également réalisée afin 
 Les scores obtenus permettent de calculer l'accuracy moyenne et l'écart-type, afin d'analyser la stabilité des performances du modèle.
 
 Enfin, la matrice de confusion est représentée graphiquement pour faciliter l'interprétation des résultats.
+
+# 6. Résultats obtenus et interprétation
+
+Le modèle Random Forest a obtenu une accuracy de 96 % sur les données de test, ce qui signifie que 432 images sur 450 ont été correctement classées.
+
+La précision, le rappel et le F1-score moyens sont également proches de 96 %, ce qui montre que le modèle présente de bonnes performances globales pour reconnaître les chiffres manuscrits.
+
+La matrice de confusion montre que les chiffres 3, 4 et 7 ont été correctement reconnus dans toutes les observations de leurs classes respectives. En revanche, le chiffre 8 présente davantage de difficultés, avec un rappel de 86 % et plusieurs confusions avec les chiffres 1, 3 et 7.
+
+La validation croisée à cinq plis donne une accuracy moyenne de 97,83 % avec un écart-type de 0,0062. Cette faible variation entre les scores indique que les performances du modèle sont relativement stables selon les différentes répartitions des données.
+
+Ces résultats montrent que Random Forest est efficace pour la reconnaissance des chiffres manuscrits, même si certaines classes restent plus difficiles à distinguer.
